@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "metric": "{app=\"service1\"}"
+  },
+  {
+    "id": 2,
+    "metric": "{app=\"service2\"}"
+  },
+  {
+    "id": 3,
+    "metric": "{app=\"service3\"}"
+  },
+  {
+    "id": 4,
+    "metric": "{app=\"service4\"}"
+  },
+  {
+    "id": 5,
+    "metric": "{app=\"service5\"}"
+  },
+  {
+    "id": 6,
+    "metric": "{app=\"service6\"}"
+  },
+  {
+    "id": 7,
+    "metric": "{app=\"service7\"}"
+  },
+  {
+    "id": 8,
+    "metric": "{app=\"service8\"}"
+  },
+  {
+    "id": 9,
+    "metric": "{app=\"service9\"}"
+  },
+  {
+    "id": 10,
+    "metric": "{app=\"ui\"}"
+  },
+  {
+    "id": 11,
+    "metric": "{app=\"loki\"}"
+  }
+]

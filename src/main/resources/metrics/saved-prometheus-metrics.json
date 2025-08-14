@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "metric": "{container=\"service1\"}"
+  },
+  {
+    "id": 2,
+    "metric": "{container=\"service2\"}"
+  },
+  {
+    "id": 3,
+    "metric": "{container=\"service3\"}"
+  },
+  {
+    "id": 4,
+    "metric": "{container=\"service4\"}"
+  },
+  {
+    "id": 5,
+    "metric": "{container=\"service5\"}"
+  },
+  {
+    "id": 6,
+    "metric": "{container=\"service6\"}"
+  },
+  {
+    "id": 7,
+    "metric": "{container=\"service7\"}"
+  },
+  {
+    "id": 8,
+    "metric": "{container=\"service8\"}"
+  },
+  {
+    "id": 9,
+    "metric": "{container=\"service9\"}"
+  },
+  {
+    "id": 10,
+    "metric": "{container=\"service10\"}"
+  },
+  {
+    "id": 11,
+    "metric": "{container=\"service11\"}"
+  },
+  {
+    "id": 12,
+    "metric": "{container=\"ui\"}"
+  },
+  {
+    "id": 13,
+    "metric": "{container=\"admin-ui\"}"
+  }
+]

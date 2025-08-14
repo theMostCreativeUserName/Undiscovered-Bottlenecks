@@ -1,0 +1,25 @@
+<assembly xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xmlns="http://maven.apache.org/ASSEMBLY/2.0.0"
+          xsi:schemaLocation="http://maven.apache.org/ASSEMBLY/2.0.0
+      http://maven.apache.org/xsd/assembly-2.0.0.xsd">
+
+    <id>rest-docs-sources</id>
+
+    <formats>
+        <format>zip</format>
+    </formats>
+
+    <baseDirectory>${project.parent.artifactId}</baseDirectory>
+
+    <fileSets>
+        <fileSet>
+            <directory>${project.build.directory}/generated-snippets</directory>
+            <outputDirectory>snippets</outputDirectory>
+        </fileSet>
+        <fileSet>
+            <directory>src/main/kotlin/edu/hm/severin/thesis/docs/asciidoc/_content</directory>
+            <outputDirectory>asciidoc</outputDirectory>
+        </fileSet>
+    </fileSets>
+
+</assembly>

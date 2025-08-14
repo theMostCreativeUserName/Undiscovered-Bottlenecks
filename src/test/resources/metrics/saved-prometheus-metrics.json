@@ -1,0 +1,127 @@
+[
+  {
+    "id": 1,
+    "metric": "{container=\"service1\"}"
+  },
+  {
+    "id": 2,
+    "metric": "{container=\"service2\"}"
+  },
+  {
+    "id": 3,
+    "metric": "{container=\"service3\"}"
+  },
+  {
+    "id": 4,
+    "metric": "{container=\"service4\"}"
+  },
+  {
+    "id": 5,
+    "metric": "{container=\"service5\"}"
+  },
+  {
+    "id": 6,
+    "metric": "{container=\"service6\"}"
+  },
+  {
+    "id": 7,
+    "metric": "{container=\"service7\"}"
+  },
+  {
+    "id": 8,
+    "metric": "{container=\"service8\"}"
+  },
+  {
+    "id": 9,
+    "metric": "{container=\"service9\"}"
+  },
+  {
+    "id": 10,
+    "metric": "{container=\"service10\"}"
+  },
+  {
+    "id": 11,
+    "metric": "{container=\"service11\"}"
+  },
+  {
+    "id": 12,
+    "metric": "{container=\"ui\"}"
+  },
+  {
+    "id": 13,
+    "metrics": "sum by (application) (rate(ingest_messages_seconds_count{application!=\"service3\",application!=\"service2\",application!=\"service1\"}[1m]))"
+  },
+  {
+    "id": 14,
+    "metrics": "sum by (application) (rate(ingest_messages_seconds_count{exception!=\"none\"}[1m]))"
+  },
+  {
+    "id": 15,
+    "metrics": "max(kafka_consumergroup_group_lag_seconds) by (cluster_name, group)"
+  },
+  {
+    "id": 16,
+    "metrics": "sum(rate(ingest_messages_seconds_sum{application=~\"service4\"}[$__interval])) by (messageType, messageSubtype)"
+  },
+  {
+    "id": 17,
+    "metrics": "sum(rate(ingest_messages_seconds_sum{application=~\"service5\"}[$__interval])) by (messageType, messageSubtype)"
+  },
+  {
+    "id": 18,
+    "metrics": "sum(rate(ingest_messages_seconds_sum{application=~\"service6\"}[$__interval])) by (messageType, messageSubtype)"
+  },
+  {
+    "id": 19,
+    "metrics": "sum(rate(ingest_messages_seconds_sum{application=~\"service4\"}[$__interval])) by (messageType, messageSubtype)"
+  },
+  {
+    "id": 20,
+    "metrics": "sum(rate(ingest_messages_seconds_sum{application=~\"service2\"}[$__interval])) by (messageType, messageSubtype)"
+  },
+  {
+    "id": 21,
+    "metrics": "sum(rate(ingest_messages_seconds_sum{application=~\"service7\"}[$__interval])) by (messageType, messageSubtype)"
+  },
+  {
+    "id": 22,
+    "metrics": "sum(rate(ingest_messages_seconds_sum{application=~\"service8\"}[$__interval])) by (messageType, messageSubtype)"
+  },
+  {
+    "id": 23,
+    "metrics": "sum(rate(ingest_messages_seconds_sum{application=~\"service9\"}[$__interval])) by (messageType, messageSubtype)"
+  },
+  {
+    "id": 24,
+    "metrics": "sum(rate(ingest_messages_seconds_sum{application=~\"middleware\"}[$__interval])) by (messageType, messageSubtype)"
+  },
+  {
+    "id": 25,
+    "metrics": "sum(rate(ingest_messages_seconds_sum{application=~\"migrations\"}[$__interval])) by (messageType, messageSubtype)"
+  },
+  {
+    "id": 26,
+    "metrics": "sum(rate(ingest_messages_seconds_sum{application=~\"service3\"}[$__interval])) by (messageType, messageSubtype)"
+  },
+  {
+    "id": 27,
+    "metrics": "sum(rate(ingest_messages_seconds_sum{application=~\"service10\"}[$__interval])) by (messageType, messageSubtype)"
+  },
+  {
+    "id": 28,
+    "metrics": "sum(rate(ingest_messages_seconds_sum{application=~\"ui\"}[$__interval])) by (messageType, messageSubtype)"
+  },
+  {
+    "id": 29,
+    "metrics": "sum(kafka_consumer_fetch_manager_records_consumed_rate) by (application)"
+  },
+  {
+    "id": 30,
+    "metrics": "kafka_consumer_fetch_manager_records_lag_max{application=\"service5\"}"
+  },
+  {
+    "id": 31,
+    "metrics": "sum(request_time_histogram_count) by (operationName)"
+  }
+
+]

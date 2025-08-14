@@ -1,0 +1,94 @@
+[[evaluation-api]]
+= Grafana Evaluation
+
+Provides all compared data and evaluates Grafana data.
+This enables the application to immediately load all previously saved evaluation data and evaluates and pulls new data if requested.
+
+
+== Get Evaluation
+
+A GET request returns data form the last hour, that has been compared from both Grafana instances.
+
+:example: get-evaluation
+include::examples.adoc[leveloffset=+1,tags=req;res;res-fields]
+
+== Get Evaluation with parameters
+
+A GET request returns data, that has been compared from both Grafana instances.
+This call enables pulling from a specified timeframe
+
+:example: get-evaluation-with-param
+include::examples.adoc[leveloffset=+1,tags=req;res;res-fields;params]
+
+
+== Get Evaluation by time
+
+A GET request returns data form the last hour, that has been compared from both Grafana instances, by timestamp
+
+:example: get-evaluation-by-time
+include::examples.adoc[leveloffset=+1,tags=req;res;res-fields]
+
+== Get Evaluation with parameters by time
+
+A GET request returns data, that has been compared from both Grafana instances.
+This call enables pulling from a specified timeframe and by timestamp.
+
+:example: get-evaluation-with-param-by-time
+include::examples.adoc[leveloffset=+1,tags=req;res;res-fields;params]
+
+== Full Data Comparison
+=== Get all saved data
+A GET request returns all saved comparison data.
+
+:example: get-all-saved-data
+include::examples.adoc[leveloffset=+1,tags=req;res;res-fields]
+
+=== Adding full data sets
+A POST request returns the newly added data.
+
+:example: post-data
+include::examples.adoc[leveloffset=+1,tags=req;res;res-fields;req]
+
+=== Removing full data sets
+A DELETE request will delete a dataset from the database.
+
+:example: delete-data
+include::examples.adoc[leveloffset=+1,tags=req;res]
+
+== Loki Data Comparison
+=== Get saved Loki data
+A GET request returns all saved loki comparison data.
+
+:example: get-loki-data
+include::examples.adoc[leveloffset=+1,tags=req;res;res-fields]
+
+=== Adding Loki data sets
+A POST request returns the newly added data.
+
+:example: post-loki-data
+include::examples.adoc[leveloffset=+1,tags=req;res;res-fields;req]
+
+=== Removing Loki data sets
+A DELETE request will delete a dataset from the database.
+
+:example: delete-loki-data
+include::examples.adoc[leveloffset=+1,tags=req;res]
+
+== Prometheus Data Comparison
+=== Get saved Prometheus data
+A GET request returns all saved Prometheus comparison data.
+
+:example: get-prom-data
+include::examples.adoc[leveloffset=+1,tags=req;res;res-fields]
+
+=== Adding Prometheus data sets
+A POST request returns the newly added data.
+
+:example: post-prom-data
+include::examples.adoc[leveloffset=+1,tags=req;res;res-fields;req]
+
+=== Removing Prometheus data sets
+A DELETE request will delete a dataset from the database.
+
+:example: delete-prom-data
+include::examples.adoc[leveloffset=+1,tags=req;res]

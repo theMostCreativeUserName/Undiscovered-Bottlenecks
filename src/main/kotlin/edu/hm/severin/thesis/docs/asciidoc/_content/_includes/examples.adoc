@@ -1,0 +1,67 @@
+// tag::pagination[]
+This resource is <<overview-pagination,paginated>>.
+// end::pagination[]
+// tag::path[]
+
+include::{snippets}/{example}/path-parameters.adoc[]
+// end::path[]
+// tag::base[]
+// tag::req[]
+
+== Example request
+// tag::req-http[]
+
+[source,http,indent=0,role="primary"]
+.HTTP
+include::{snippets}/{example}/http-request.adoc[]
+
+[source,indent=0,role="secondary"]
+.HTTPie
+include::{snippets}/{example}/httpie-request.adoc[]
+
+[source,indent=0,role="secondary"]
+.cURL
+include::{snippets}/{example}/curl-request.adoc[]
+
+// end::req-http[]
+// end::req[]
+// tag::req-headers[]
+
+.Request Headers
+include::{snippets}/{example}/request-headers.adoc[]
+// end::req-headers[]
+// end::base[]
+// tag::params[]
+
+.Request Parameters
+include::{snippets}/{example}/query-parameters.adoc[]
+// end::params[]
+// tag::req-fields[]
+
+.Request Fields
+include::{snippets}/{example}/request-fields.adoc[]
+// end::req-fields[]
+// tag::base[]
+// tag::res[]
+
+== Example response
+// tag::res-http[]
+
+include::{snippets}/{example}/http-response.adoc[]
+// end::res-http[]
+// end::res[]
+// end::base[]
+// tag::res-fields[]
+
+.Response Fields
+include::{snippets}/{example}/response-fields.adoc[]
+// end::res-fields[]
+// tag::pagination[]
+
+For field explanation see <<Pagination>>.
+// end::pagination[]
+// tag::links[]
+
+.Links
+include::{snippets}/{example}/links.adoc[]
+//end::links[]

@@ -1,0 +1,18 @@
+[[load-api]]
+= Load Testing
+Load Testing will be executed over all available components in the testing environment. The production environment is only querried for its current data to determine an appropriate load for the testing.
+
+== Full Load Testing
+
+A GET request will run load tests for the application and will return the elapsed tracked data.
+
+:example: get-full-load-testing
+include::examples.adoc[leveloffset=+1,tags=req;res;res-fields]
+
+== Get Token
+
+A GET request will return the current token for this session
+
+:example: get-token
+include::examples.adoc[leveloffset=+1,tags=req;res;res-fields]
+

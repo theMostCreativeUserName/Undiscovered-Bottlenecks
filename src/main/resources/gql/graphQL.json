@@ -1,0 +1,186 @@
+[
+  {
+    "id": 1,
+    "keyword": "cloud-connector",
+    "usedInProd": false,
+    "operation": 2,
+    "operationName": "updateCloudConnector",
+    "query": "\"mutation updateCloudConnector($deviceId: String!, $ipAddress: IPv4!, $enabled: Boolean!, $registrationId: String) {\\n  updateCloudConnector(\\n    deviceId: $deviceId\\n    ipAddress: $ipAddress\\n    enabled: $enabled\\n    registrationId: $registrationId\\n  )\\n}\\n\""
+  },
+  {
+    "id": 2,
+    "keyword": "cloud-connector",
+    "usedInProd": false,
+    "operation": 4,
+    "operationName": "regenerateSymmetricKey",
+    "query": "\"mutation regenerateSymmetricKey($registrationId: String!) {\\n    regenerateSymmetricKey(registrationId: $registrationId) {\\n        registrationId\\n        key\\n    }\\n}\""
+  },
+  {
+    "id": 3,
+    "keyword": "cloud-connector",
+    "usedInProd": true,
+    "operation": 3,
+    "operationName": "getCloudConnectors",
+    "query": "\"query getCloudConnectors {\\n  cloudConnectors {\\n    deviceId\\n    registrationId\\n    ipAddress\\n    enabled\\n    online\\n    assignedAssets\\n    onboardedAssets\\n    notOnboardedAssets\\n    attestationMethod\\n    __typename\\n  }\\n}\\n\""
+  },
+  {
+    "id": 4,
+    "keyword": "user",
+    "usedInProd": false,
+    "operation": 0,
+    "operationName": "createUser",
+    "query": "\"mutation createUser($user: UserInput!) {\\n  createUser(user: $user) {\\n    id\\n    __typename\\n  }\\n}\\n\""
+  },
+  {
+    "id": 5,
+    "keyword": "user",
+    "usedInProd": false,
+    "operation": 4,
+    "operationName": "resendWelcomeEmail",
+    "query": "\"mutation resendWelcomeEmail($userId: String!, $locale: String!) {\\n    sendWelcomeNotification(userId: $userId, locale: $locale)\\n}\\n\""
+  },
+  {
+    "id": 6,
+    "keyword": "user",
+    "usedInProd": false,
+    "operation": 1,
+    "operationName": "deleteUser",
+    "query": "\"mutation deleteUser($id: String!) {\\n    deleteUser(id: $id)\\n}\""
+  },
+  {
+    "id": 7,
+    "keyword": "user",
+    "usedInProd": false,
+    "operation": 2,
+    "operationName": "updateUser",
+    "query": "\"mutation updateUser($id: String!, $user: UserInput!) {\\n    updateUser(id: $id, user: $user) {\\n        id\\n        __typename\\n }\\n}\\n\""
+  },
+  {
+    "id": 8,
+    "keyword": "user",
+    "usedInProd": true,
+    "operation": 3,
+    "operationName": "getUsers",
+    "query": "\"query getUsers($offset: Int!, $limit: Int!, $sort: UserSortInput!, $filter: String) {\\n  users(offset: $offset, limit: $limit, sort: $sort, filter: $filter) {\\n    users {\\n      id\\n      enabled\\n      username\\n      firstName\\n      lastName\\n      email\\n      locale\\n      lastLogin\\n      roles {\\n        id\\n        name\\n        __typename\\n      }\\n      __typename\\n    }\\n    totalCount\\n    __typename\\n  }\\n}\\n\""
+  },
+  {
+    "id": 9,
+    "keyword": "event-notification-rule",
+    "usedInProd": false,
+    "operation": 0,
+    "operationName": "createEventNotificationRule",
+    "query": "\"mutation createEventNotificationRule($rule: EventNotificationRuleInput!) {\\n    createEventNotificationRule(eventNotificationRule: $rule) {\\n        id\\n    __typename\\n}\\n}\\n\""
+  },
+  {
+    "id": 10,
+    "keyword": "event-notification-rule",
+    "usedInProd": false,
+    "operation": 2,
+    "operationName": "updateEventNotificationRule",
+    "query": "\"mutation updateEventNotificationRule($id: Int!, $rule: EventNotificationRuleInput!) {\\n    updateEventNotificationRule(id: $id, eventNotificationRule: $rule) {\\n        id\\n     __typename\\n      }\\n}\\n\""
+  },
+  {
+    "id": 11,
+    "keyword": "event-notification-rule",
+    "usedInProd": false,
+    "operation": 1,
+    "operationName": "deleteEventNotificationRule",
+    "query": "\"mutation deleteEventNotificationRule($id: Int!) {\\n    deleteEventNotificationRule(id: $id)\\n}\\n\""
+  },
+  {
+    "id": 12,
+    "keyword": "event-notification-rule",
+    "usedInProd": true,
+    "operation": 3,
+    "operationName": "deleteEventNotificationRule",
+    "query": "\"query deleteEventNotificationRule($limit: Int!, $offset: Int!) {\\n    eventNotificationRules(offset: $offset, limit: $limit) {\\n        eventNotificationRules {\\n            id\\n            name\\n            category\\n            module\\n            messageNumber\\n            lastModifiedAt\\n            lastModifiedBy\\n            emailReceivers\\n            locale\\n            locations {\\n                id\\n                path {\\n                    id\\n                    name\\n                    hierarchyLevel\\n                }\\n            }\\n        }\\n        totalCount\\n    __typename\\n      }\\n}\\n\""
+  },
+  {
+    "id": 13,
+    "keyword": "location",
+    "usedInProd": false,
+    "operation": 0,
+    "operationName": "createLocation",
+    "query": "\"mutation createLocation($name: String!, $parentId: Int) {\\n    createLocation(name: $name, parentId: $parentId) {\\n        id\\n    __typename\\n}\\n}\\n\""
+  },
+  {
+    "id": 14,
+    "keyword": "location",
+    "usedInProd": false,
+    "operationName": "deleteLocation",
+    "operation": 1,
+    "query": "\"mutation deleteLocation($id: Int!) {\\n    deleteLocation(id: $id)\\n}\\n\""
+  },
+  {
+    "id": 15,
+    "keyword": "location",
+    "usedInProd": false,
+    "operationName": "renameLocation",
+    "operation": 2,
+    "query": "\"mutation renameLocation($id: Int!, $name: String!) {\\n    renameLocation(id: $id, name: $name)\\n}\\n\""
+  },
+  {
+    "id": 16,
+    "keyword": "location",
+    "usedInProd": true,
+    "operation": 3,
+    "operationName": "getLocationsForTree",
+    "query": "\"query getLocationsForTree($parentId: Int, $search: String, $searchPath: Boolean) {\\n  locations(parentId: $parentId, search: $search, searchPath: $searchPath) {\\n    id\\n    name\\n    hierarchyLevel\\n    hasChildren\\n    assignedAssets\\n    path {\\n      id\\n      name\\n      __typename\\n    }\\n    __typename\\n  }\\n}\\n\""
+  },
+  {
+    "id": 17,
+    "keyword": "asset",
+    "usedInProd": true,
+    "operation": 3,
+    "operationName": "getAssets",
+    "query": "\"query getAssets($offset: Int!, $limit: Int!, $sort: AmAssetsSortInput, $filter: AmAssetFilter) {\\n    amAssets(offset: $offset, limit: $limit, sort: $sort, filter: $filter) {\\n        items {\\n            id\\n            krc {\\n                pcName\\n            }\\n            robot {\\n                serialNumber\\n                firstOnlineAt\\n                status\\n                name\\n                type\\n            }\\n            cloudConnectorDeviceId\\n        }\\n        totalCount\\n    }\\n}\""
+  },
+  {
+    "id": 19,
+    "keyword": "asset",
+    "usedInProd": true,
+    "operation": 3,
+    "operationName": "getAggregatedData",
+    "query": "\"query getAggregatedData($field: String!, $filter: AssetFilter, $bucketCount: Int) {\\n  aggregatedData(field: $field, assetFilter: $filter, bucketCount: $bucketCount) {\\n    value\\n    count\\n    __typename\\n  }\\n}\\n\""
+  },
+  {
+    "id": 20,
+    "keyword": "event-blocking-rule",
+    "usedInProd": false,
+    "operation": 0,
+    "operationName": "createEventBlockingRule",
+    "query": "\"mutation createEventBlockingRule($description: String, $module: String, $category: EventCategory, $messageNumber: Int) {\\n    createEventBlockingEntry(\\n        description: $description\\n        module: $module\\n        category: $category\\n        messageNumber: $messageNumber\\n    ) {\\n        id\\n    __typename\\n}\\n}\""
+  },
+  {
+    "id": 21,
+    "keyword": "event-blocking-rule",
+    "usedInProd": false,
+    "operation": 1,
+    "operationName": "deleteEventBlockingRule",
+    "query": "\"mutation deleteEventBlockingRule($id: Int!) {\\n    deleteEventBlockingEntry(id: $id)\\n}\""
+  },
+  {
+    "id": 22,
+    "keyword": "event-blocking-rule",
+    "usedInProd": false,
+    "operation": 2,
+    "operationName": "updateEventBlockingRule",
+    "query": "\"mutation updateEventBlockingRule(\\n    $id: Int!\\n    $description: String\\n    $module: String\\n    $category: EventCategory\\n    $messageNumber: Int\\n) {\\n    updateEventBlockingEntry(\\n        id: $id\\n        description: $description\\n        module: $module\\n        category: $category\\n        messageNumber: $messageNumber\\n    ) {\\n        id\\n    __typename\\n }\\n}\""
+  },
+  {
+    "id": 22,
+    "keyword": "event-blocking-rule",
+    "usedInProd": true,
+    "operation": 3,
+    "operationName": "getEventBlockingEntries",
+    "query": "\"query getEventBlockingEntries {\\n  eventBlockingEntries {\\n    id\\n    messageNumber\\n    lastModifiedBy\\n    lastModifiedAt\\n    description\\n    module\\n    category\\n    __typename\\n  }\\n}\\n\""
+  },
+  {
+    "id": 23,
+    "keyword": "cloud-connector",
+    "usedInProd": false,
+    "operation": 0,
+    "operationName": "createSymmetricKeyCloudConnectorEnrollment",
+    "query": "\"mutation createSymmetricKeyCloudConnectorEnrollment($deviceId: String!, $ipAddress: IPv4, $enabled: Boolean!) {\\n  createSymmetricKeyCloudConnectorEnrollment(\\n    deviceId: $deviceId\\n    ipAddress: $ipAddress\\n    enabled: $enabled\\n  ) {\\n    key\\n    registrationId\\n    __typename\\n  }\\n}\\n\""
+  }
+]

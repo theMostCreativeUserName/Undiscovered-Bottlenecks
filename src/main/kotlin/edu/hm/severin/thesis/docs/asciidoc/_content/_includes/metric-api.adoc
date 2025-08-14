@@ -1,0 +1,46 @@
+[[metric-api]]
+= Metrics
+
+Metrics for querying the respective Grafana data sources can be saved locally in JSON-Format.
+This enables the application to immediately load all wanted metrics and query them automatically as soon as a comparison is requested
+
+== Get all metrics
+
+A GET request will return all saved metrics.
+
+:example: get-all-metrics
+include::examples.adoc[leveloffset=+1,tags=req;res;res-fields]
+
+== Add new Metrics
+
+A POST request with for either _/azure, /loki,_ or _/prometheus_ adds a new metric to the database.
+These will only be saved for the current session
+
+=== Add an Azure Monitor metric
+
+A POST request will return the newly added metric
+
+:example: post-new-azure
+include::examples.adoc[leveloffset=+1,tags=req;res;res-fields,req-fields]
+
+=== Add a Loki metric
+
+A POST request will return the newly added metric
+
+:example: post-new-loki
+include::examples.adoc[leveloffset=+1,tags=req;res;res-fields,req-fields]
+
+=== Add an Prometheus metric
+
+A POST request will return the newly added metric
+
+:example: post-new-prom
+include::examples.adoc[leveloffset=+1,tags=req;res;res-fields,req-fields]
+
+== Shutdown the database
+
+A GET method will save the current metric-database to be loaded on the next startup.
+Metrics added in this session will show up and those deleted are permanently removed.
+
+:example: get-shutdown
+include::examples.adoc[leveloffset=+1,tags=req;res;res-fields]
